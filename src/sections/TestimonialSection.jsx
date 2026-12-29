@@ -73,25 +73,6 @@ const TestimonialSection = () => {
         <h1 className="text-black third-title">Talking</h1>
       </div>
 
-      <div className="pin-box">
-        {cards.map((card, index) => (
-          <div
-            key={index}
-            className={`vd-card ${card.translation} ${card.rotation}`}
-            onMouseEnter={() => handlePlay(index)}
-            onMouseLeave={() => handlePause(index)}
-          >
-            <video
-              ref={(el) => (vdRef.current[index] = el)}
-              src={card.src}
-              playsInline
-              muted
-              loop
-              className="size-full object-cover"
-            />
-          </div>
-        ))}
-      </div>
     </section>
   );
 };
